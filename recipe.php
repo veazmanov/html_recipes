@@ -14,6 +14,7 @@
         <div class="recipe-tools">
             <a href="index.php">← All recipes</a>
             <button type="button" class="print-button" onclick="window.print()">Print</button>
+            <button type="button" class="print-button" onclick="printIngredients()">Print ingredients</button>
         </div>
         <?php
         $path = "html/$name.html";
@@ -79,6 +80,33 @@
                     });
                 });
             })();
+            </script>";
+
+            // Print ingredients only: tag the title, the first section
+            // heading and the list under it, then hide everything else.
+            echo "
+            <script>
+            function printIngredients() {
+                const container = document.querySelector('.container');
+                const keep = [];
+                const title = container.querySelector(':scope > h1');
+                const heading = container.querySelector(':scope > h2');
+                if (title) keep.push(title);
+                if (heading) {
+                    keep.push(heading);
+                    let el = heading.nextElementSibling;
+                    while (el && el.tagName !== 'H2') { keep.push(el); el = el.nextElementSibling; }
+                }
+                keep.forEach((el) => el.classList.add('ingredients-only'));
+                document.body.classList.add('print-ingredients');
+                const reset = () => {
+                    document.body.classList.remove('print-ingredients');
+                    keep.forEach((el) => el.classList.remove('ingredients-only'));
+                    window.removeEventListener('afterprint', reset);
+                };
+                window.addEventListener('afterprint', reset);
+                window.print();
+            }
             </script>";
 
             // 4. Numbered instructions: clicking step N marks steps 1..N done.

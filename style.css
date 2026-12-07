@@ -163,6 +163,14 @@ hr {
   cursor: pointer;
 }
 
+.recipe-tools a {
+  margin-right: auto;
+}
+
+.print-button + .print-button {
+  margin-left: 0.5rem;
+}
+
 .print-button:hover {
   color: var(--ink);
   border-color: var(--ink);
@@ -559,5 +567,12 @@ footer {
 
   .card-body {
     padding: 0.15rem 0;
+  }
+}
+
+/* "Print ingredients": only the title and the ingredients section */
+@media print {
+  body.print-ingredients .container > :not(.ingredients-only) {
+    display: none !important;
   }
 }

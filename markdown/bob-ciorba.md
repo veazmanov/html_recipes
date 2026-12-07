@@ -20,6 +20,8 @@ thumbnail: https://img.vjbe.net/bob-ciorba7.webp
 - [ ] 2 tablespoons olive oil
 - [ ] 1 large onion, finely chopped
 - [ ] 2 carrots, diced
+- [ ] 1 green bell pepper, diced
+- [ ] 1 red bell pepper, diced
 - [ ] 2 sticks celery, diced
 - [ ] 2 cloves garlic, minced
 - [ ] 1 tablespoon paprika
@@ -32,7 +34,7 @@ thumbnail: https://img.vjbe.net/bob-ciorba7.webp
 
 ## How to make it
 
-1. Fry the diced celery, onion and carrots in the olive oil until soft.
+1. Fry the diced celery, onion, carrots and bell peppers in the olive oil until soft.
 2. Stir in the paprika.
 3. Add the tomatoes and cook for a few minutes until slightly thickened.
 4. Add the canned beans and stock. Bring to a boil, then reduce to a simmer.

@@ -1,36 +1,29 @@
 /* Recipe styles, after plainoldtext.vjbe.net: a Tufte-ish serif page on warm paper,
-   with a dark theme that follows the system setting and a print sheet that is always
+   with a dark theme that defaults to the system setting and a print sheet that is always
    black on white. Every colour is a variable here. */
 
 :root {
-  color-scheme: light;
-  --page: #fffff8;
-  --paper: #fdfaef;
-  --panel: #f3eedf;
-  --panel-edge: #ddd3b9;
-  --ink: #1a1712;
-  --ink-soft: #4a4438;
-  --ink-muted: #6b6455;
-  --rule: #d8d2c4;
-  --accent: #8a2b1d;
-  --link: #0b5394;
-  --shadow-rgb: 60, 45, 10;
+  color-scheme: light dark;
+  --page: light-dark(#fffff8, #1a1814);
+  --paper: light-dark(#fdfaef, #23201a);
+  --panel: light-dark(#f3eedf, #2a261f);
+  --panel-edge: light-dark(#ddd3b9, #463f32);
+  --ink: light-dark(#1a1712, #e8e1d1);
+  --ink-soft: light-dark(#4a4438, #c9c0ad);
+  --ink-muted: light-dark(#6b6455, #a39a87);
+  --rule: light-dark(#d8d2c4, #3d382f);
+  --accent: light-dark(#8a2b1d, #d9826f);
+  --link: light-dark(#0b5394, #8db8e8);
+  --shadow: light-dark(rgba(60, 45, 10, 0.08), rgba(0, 0, 0, 0.08));
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+@media screen {
+  :root[data-theme="dark"] {
     color-scheme: dark;
-    --page: #1a1814;
-    --paper: #23201a;
-    --panel: #2a261f;
-    --panel-edge: #463f32;
-    --ink: #e8e1d1;
-    --ink-soft: #c9c0ad;
-    --ink-muted: #a39a87;
-    --rule: #3d382f;
-    --accent: #d9826f;
-    --link: #8db8e8;
-    --shadow-rgb: 0, 0, 0;
+  }
+
+  :root[data-theme="light"] {
+    color-scheme: light;
   }
 }
 
@@ -104,8 +97,34 @@ hr {
 /* Masthead: site name on a double-ruled plaque */
 
 .site-masthead {
+  position: relative;
   text-align: center;
   margin-bottom: 2.5rem;
+}
+
+.theme-toggle {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+
+.theme-toggle input {
+  accent-color: var(--accent);
+  vertical-align: middle;
+}
+
+@media (max-width: 600px) {
+  .theme-toggle:not([hidden]) {
+    position: static;
+    display: block;
+    transform: none;
+    margin-top: 0.5rem;
+  }
 }
 
 .site-logo {
@@ -115,7 +134,7 @@ hr {
   text-decoration: none;
   background: var(--paper);
   border: 1px solid var(--ink);
-  box-shadow: 0 2px 6px rgba(var(--shadow-rgb), 0.08);
+  box-shadow: 0 2px 6px var(--shadow);
 }
 
 .site-logo-name {

@@ -6,6 +6,7 @@
     <?php $name = basename($_GET['name'] ?? ''); ?>
     <title><?php echo $name ? htmlspecialchars(ucwords(str_replace('-', ' ', $name))) . ' | Recipes' : 'Recipe'; ?></title>
     <?php $css_version = @filemtime(__DIR__ . '/style.css') ?: time(); ?>
+    <?php include "theme.php"; ?>
     <link rel="stylesheet" href="style.css?v=<?php echo $css_version; ?>">
 </head>
 <body>

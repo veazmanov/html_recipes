@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recipes</title>
     <?php $css_version = @filemtime(__DIR__ . '/style.css') ?: time(); ?>
+    <?php include "theme.php"; ?>
     <link rel="stylesheet" href="style.css?v=<?php echo $css_version; ?>">
 </head>
 

@@ -13,12 +13,12 @@
 # How to make it
 
 
-- [ ] butter in the pan
-- [ ] flour in the pan and whisk
-- [ ] black pepper
-- [ ] milk
-- [ ] heavy cream
-- [ ] macaroni (cooked)
-- [ ] then put in baking tray with springled cheese (parmesan) on top, 
-- [ ] then put in oven for 30 minutes 
-- [ ] voila
+1. butter in the pan
+2. flour in the pan and whisk
+3. black pepper
+4. milk
+5. heavy cream
+6. macaroni (cooked)
+7. then put in baking tray with springled cheese (parmesan) on top, 
+8. then put in oven for 30 minutes 
+9. voila

@@ -8,6 +8,17 @@ function save(key, value) {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* Storage may be disabled. */ }
 }
 
+// Count how often each recipe is used, for "Most used" on the homepage.
+// Opening it counts once a day, so reloading while cooking adds nothing.
+(function () {
+    const uses = load('recipe-uses');
+    const today = new Date().toLocaleDateString('sv'); // YYYY-MM-DD, local time
+    const use = uses[recipe] || { count: 0, last: '' };
+    if (use.last === today) return;
+    uses[recipe] = { count: use.count + 1, last: today };
+    save('recipe-uses', uses);
+})();
+
 // Task lists: Hugo renders "- [ ]" as a disabled checkbox with loose text.
 // Enable it, wrap the item in a label so the text is clickable too, and
 // remember what is ticked per recipe.
@@ -41,7 +52,11 @@ function save(key, value) {
     document.querySelectorAll('.container ol').forEach((list, listIndex) => {
         const steps = Array.from(list.children).filter((el) => el.tagName === 'LI');
         let done = saved[listIndex] || 0;
-        const render = () => steps.forEach((step, i) => step.classList.toggle('done', i < done));
+        const render = () => steps.forEach((step, i) => {
+            step.classList.toggle('done', i < done);
+            // Highlight the next step, but only once cooking has started.
+            step.classList.toggle('current', done > 0 && i === done);
+        });
         const select = (i) => {
             done = (done === i + 1) ? i : i + 1;
             saved[listIndex] = done;

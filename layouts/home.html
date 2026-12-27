@@ -2,10 +2,15 @@
 <div class="search-container">
     <input type="text" id="recipeSearch" placeholder="Search recipes..." autocomplete="off">
 </div>
+<section id="mostUsed" hidden>
+    <h2>Most used</h2>
+    <div class="recipe-grid"></div>
+    <h2>All recipes</h2>
+</section>
 <div class="recipe-grid" id="recipeGrid">
     {{ range sort site.RegularPages "File.ContentBaseName" }}
     {{ $title := partial "title.html" . }}
-    <a href="{{ .RelPermalink }}" class="recipe-card" data-title="{{ lower $title }}">
+    <a href="{{ .RelPermalink }}" class="recipe-card" data-recipe="{{ .File.ContentBaseName }}" data-title="{{ lower $title }}">
         <div class="card-body">
             <h3>{{ $title }}</h3>
             <span class="view-link">View Recipe →</span>
@@ -17,12 +22,40 @@
 
 {{ define "scripts" }}
 <script>
-    const cards = document.querySelectorAll('.recipe-card');
-    document.getElementById('recipeSearch').addEventListener('input', (e) => {
-        const query = e.target.value.toLowerCase();
+    const cards = [...document.querySelectorAll('#recipeGrid .recipe-card')];
+    const search = document.getElementById('recipeSearch');
+    const mostUsed = document.getElementById('mostUsed');
+
+    // Counted in recipe.js, and kept only in this browser.
+    function showMostUsed() {
+        let uses = {};
+        try { uses = JSON.parse(localStorage.getItem('recipe-uses')) || {}; } catch { /* Storage may be disabled. */ }
+        const top = cards
+            .filter((card) => uses[card.dataset.recipe])
+            .sort((a, b) => {
+                const x = uses[a.dataset.recipe], y = uses[b.dataset.recipe];
+                return y.count - x.count || y.last.localeCompare(x.last);
+            })
+            .slice(0, 4);
+        mostUsed.querySelector('.recipe-grid').replaceChildren(...top.map((card) => {
+            const copy = card.cloneNode(true);
+            copy.style.display = '';
+            return copy;
+        }));
+        mostUsed.hidden = !top.length || search.value !== '';
+    }
+
+    function filter() {
+        const query = search.value.toLowerCase();
         cards.forEach((card) => {
             card.style.display = card.dataset.title.includes(query) ? '' : 'none';
         });
-    });
+        showMostUsed();
+    }
+
+    search.addEventListener('input', filter);
+    // Also runs when coming back with the back button.
+    window.addEventListener('pageshow', filter);
+    filter();
 </script>
 {{ end }}

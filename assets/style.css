@@ -355,9 +355,36 @@ ol li.step {
   cursor: pointer;
 }
 
-ol li.done,
-ol li.done::before {
-  color: var(--ink-muted);
+/* Screen only: a printed recipe is always clean. */
+@media screen {
+  ol li.done {
+    color: var(--ink-muted);
+  }
+
+  /* The next step to do. The shadows extend the panel into the margins
+     without moving the text. */
+  ol li.current {
+    background: var(--panel);
+    box-shadow: 0 0 0 0.5rem var(--panel), -0.2rem 0 0 0.5rem var(--accent);
+    margin-block: 1.4rem;
+  }
+
+  ol li.done::before {
+    content: "\2713";
+    font-size: 1.35em;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  ol li.done .step-photos {
+    opacity: 0.4;
+  }
+}
+
+@media (hover: hover) {
+  ol li.step:hover::before {
+    font-weight: 700;
+  }
 }
 
 /* Images */

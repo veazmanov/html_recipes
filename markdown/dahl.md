@@ -23,13 +23,13 @@ images:
 
 ## 🍳 Instructions
 
-- [ ] Add olive oil to a large pan over medium heat.
-- [ ] Add onions and stir until translucent (about 5 minutes).
-- [ ] Add garlic, turmeric, cumin, and garam masala; cook for 1 minute until fragrant.
-- [ ] Add red split lentils, vegetable bouillon cube, and water/broth. Let simmer for 10 minutes.
-- [ ] Add coconut milk or cream and the chickpeas, and stir well.
-- [ ] Simmer for another 10 minutes, stirring occasionally.
-- [ ] Add chopped tomatoes and cook for 5 more minutes.
-- [ ] Stir in the spinach and cook for 1 to 2 minutes until just wilted.
-- [ ] Add lemon juice, salt, and pepper to taste.
-- [ ] Serve with rice or naan bread.
+1. Add olive oil to a large pan over medium heat.
+2. Add onions and stir until translucent (about 5 minutes).
+3. Add garlic, turmeric, cumin, and garam masala; cook for 1 minute until fragrant.
+4. Add red split lentils, vegetable bouillon cube, and water/broth. Let simmer for 10 minutes.
+5. Add coconut milk or cream and the chickpeas, and stir well.
+6. Simmer for another 10 minutes, stirring occasionally.
+7. Add chopped tomatoes and cook for 5 more minutes.
+8. Stir in the spinach and cook for 1 to 2 minutes until just wilted.
+9. Add lemon juice, salt, and pepper to taste.
+10. Serve with rice or naan bread.

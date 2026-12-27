@@ -16,7 +16,6 @@ images:
 - [ ] 1 green bell pepper, diced
 - [ ] 1 red bell pepper, diced
 - [ ] 2 sticks celery, diced
-- [ ] 2 cloves garlic, minced
 - [ ] 1 tablespoon paprika
 - [ ] 2 tomatoes, grated, or 400g canned chopped tomatoes
 - [ ] 2 tbsp flour, whisked into 100ml cold water

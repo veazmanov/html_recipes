@@ -1,7 +1,6 @@
 ---
 images:
-  - https://img.vjbe.net/pasta-salad1.webp
-thumbnail: https://img.vjbe.net/pasta-salad1.webp
+  - img/pasta-salad1.webp
 ---
 
 

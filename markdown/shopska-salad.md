@@ -1,6 +1,6 @@
 ---
 images:
-- https://drive.vjbe.net/2026-08-25-IMG_20260821_123326_532.jpg
+- img/shopska-salad1.webp
 
 ---
 

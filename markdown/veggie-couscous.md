@@ -1,7 +1,6 @@
 ---
 images:
-  - https://img.vjbe.net/veggie-couscous1.webp
-thumbnail: https://img.vjbe.net/veggie-couscous1.webp
+  - img/veggie-couscous1.webp
 ---
 
 

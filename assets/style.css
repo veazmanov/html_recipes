@@ -102,7 +102,11 @@ hr {
   margin-bottom: 2.5rem;
 }
 
-.theme-toggle {
+.theme-toggle:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  line-height: 1;
   position: absolute;
   right: 0;
   top: 50%;
@@ -114,14 +118,14 @@ hr {
 }
 
 .theme-toggle input {
-  accent-color: var(--accent);
-  vertical-align: middle;
+  margin: 0;
+  top: -2px;
 }
 
 @media (max-width: 600px) {
   .theme-toggle:not([hidden]) {
     position: static;
-    display: block;
+    justify-content: center;
     transform: none;
     margin-top: 0.5rem;
   }
@@ -129,6 +133,7 @@ hr {
 
 .site-logo {
   display: inline-block;
+  vertical-align: top;
   padding: 4px;
   color: var(--ink);
   text-decoration: none;
@@ -141,9 +146,9 @@ hr {
   display: block;
   padding: 0.45rem 1.4rem 0.5rem;
   border: 1px solid var(--ink);
-  font-size: 1.8rem;
+  font-size: 1.4rem;
   line-height: 1;
-  font-variant: small-caps;
+  text-transform: uppercase;
   letter-spacing: 0.12em;
   white-space: nowrap;
 }
@@ -153,7 +158,7 @@ hr {
   content: "\25C6";
   display: inline-block;
   margin: 0 0.7em;
-  font-size: 0.4em;
+  font-size: 0.5em;
   vertical-align: middle;
   color: var(--accent);
   letter-spacing: 0;
@@ -334,16 +339,16 @@ ol {
 
 ol li {
   counter-increment: item;
-  display: flex;
-  align-items: flex-start;
+  position: relative;
+  padding-left: 1.8rem;
   margin-bottom: 0.75rem;
 }
 
 ol li::before {
   content: counter(item) ".";
   color: var(--accent);
-  min-width: 1.8rem;
-  flex: 0 0 auto;
+  position: absolute;
+  left: 0;
 }
 
 ol li.step {
@@ -395,10 +400,33 @@ figcaption {
   object-fit: cover;
 }
 
-/* Recipe page: image carousel */
+/* Recipe page: photos */
+
+/* Step photos: small, in a row under the step they belong to. */
+
+.step-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.25rem, 1fr));
+  gap: 0.6rem;
+  margin: 0.6rem 0 0.4rem;
+}
+
+/* Line up with the text next to a checkbox. */
+ul.task-list .step-photos {
+  margin-left: 1.45rem;
+}
+
+.step-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin: 0;
+  border: 1px solid var(--panel-edge);
+}
 
 .carousel-container {
-  margin-top: 2.5rem;
+  container-type: inline-size;
+  margin-bottom: 1.5rem;
 }
 
 .carousel-track {
@@ -425,13 +453,14 @@ figcaption {
   border: 1px solid var(--panel-edge);
 }
 
-/* A photo on its own is shown whole, in its own shape. */
+/* A photo on its own fills the page. Landscape is shown whole; portrait is
+   trimmed to 4:3, a little below the middle where the plate usually is. */
 .carousel-img:only-child {
-  flex: 0 1 auto;
-  width: auto;
-  max-height: 36rem;
+  flex-basis: 100%;
+  width: 100%;
+  max-height: 75cqw;
   aspect-ratio: auto;
-  margin: 0 auto;
+  object-position: center 60%;
 }
 
 .carousel-hint {
@@ -469,8 +498,8 @@ footer {
   }
 
   .site-logo-name {
-    font-size: 1.4rem;
-    padding: 0.4rem 0.8rem;
+    font-size: 1.15rem;
+    padding: 0.5rem 0.8rem;
   }
 }
 
@@ -511,6 +540,7 @@ footer {
   .recipe-tools,
   .search-container,
   .carousel-container,
+  .step-photos,
   .hero-image,
   .recipe-gallery,
   footer,

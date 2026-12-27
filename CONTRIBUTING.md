@@ -1,29 +1,29 @@
-
-Name images however you like and send them to me — just list their
-full URLs in the recipe's frontmatter (see below) so the site knows
-where to fetch them from.
+Send me your photos in any format, or link to them by full URL.
 
 Use task lists [ ] for ingredients.
 
-## Frontmatter
+## Photos
 
-Every markdown file can optionally start with a frontmatter block
-listing its images as full URLs (including protocol):
+There are two kinds, and where you put them decides which is which.
+
+**The finished dish** goes in the frontmatter and is shown large under the
+title. More than one becomes a carousel, best photo first.
 
 ```
 ---
 images:
-  - https://img.vjbe.net/snijbonen1.webp
-  - https://img.vjbe.net/snijbonen2.webp
-thumbnail: https://img.vjbe.net/snijbonen1.webp
+  - img/bob-ciorba8.webp
 ---
 ```
 
-- `images` is the ordered list of full image URLs for the carousel.
-  They don't have to live on img.vjbe.net — any reachable URL works.
-  Images kept in this repo go in `static/img/` and are listed as
-  `img/name.webp`.
-- `thumbnail` is optional — it defaults to the first image in `images`
-  if omitted. (Not used yet, but reserved for a future recipe-card
-  thumbnail on the index page.)
-- Recipes with no images can skip the frontmatter block entirely.
+**A step** goes in the text, indented under the step it shows. It appears
+small in that spot, and several in a row sit side by side.
+
+```
+1. Fry the diced celery, onion and carrots until soft.
+   ![Chopped onion](/img/bob-ciorba1.webp)
+   ![Sliced carrots](/img/bob-ciorba2.webp)
+```
+
+Photos kept in this repo go in `static/img/`. Any full URL works too.
+Recipes without a finished photo can skip the frontmatter.

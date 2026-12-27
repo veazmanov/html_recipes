@@ -1,9 +1,3 @@
----
-images:
-    - https://img.vjbe.net/jiso-stir-fry.jpeg
-
----
-
 # Jiso's Savory Beef & Aubergine Stir-Fry
 
 ## 🧑‍🍳 Mise en place
@@ -13,6 +7,8 @@ images:
 * [ ] 🥩 Ground Beef, room temperature
 * [ ] 🫙 Soy Sauce & Oyster Sauce, whisked together (2:1 ratio)
 * [ ] 🫒 Olive Oil, for the pan
+
+![Chopped aubergine and onion on the board](/img/jiso-stir-fry1.webp)
 
 ---
 

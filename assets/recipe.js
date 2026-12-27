@@ -17,8 +17,8 @@ function save(key, value) {
     document.querySelectorAll('.container li input[type="checkbox"]').forEach((box) => {
         const label = document.createElement('label');
         box.parentNode.insertBefore(label, box);
-        // Stop at a nested list, so its items keep their own labels.
-        while (label.nextSibling && !['UL', 'OL'].includes(label.nextSibling.nodeName)) {
+        // Stop at step photos and nested lists: clicking those shouldn't tick this item.
+        while (label.nextSibling && !label.nextSibling.matches?.('ul, ol, .step-photos')) {
             label.append(label.nextSibling);
         }
         box.closest('ul, ol').classList.add('task-list');
@@ -51,9 +51,9 @@ function save(key, value) {
         steps.forEach((step, i) => {
             step.classList.add('step');
             step.tabIndex = 0;
-            step.addEventListener('click', () => select(i));
+            step.addEventListener('click', (e) => { if (!e.target.closest('a')) select(i); });
             step.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); select(i); }
+                if (e.target === step && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); select(i); }
             });
         });
         render();

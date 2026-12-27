@@ -1,6 +1,6 @@
 ---
 images:
-   - https://img.vjbe.net/dahl.webp
+   - img/dahl1.webp
 ---
 # Easy Red Lentil Dahl
 

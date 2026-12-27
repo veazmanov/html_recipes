@@ -1,0 +1,11 @@
+{{- /* Photos of the finished dish, from "images" in the frontmatter. */ -}}
+{{- $title := partial "title.html" . -}}
+{{- with .Params.images -}}
+<div class="carousel-container">
+    <div class="carousel-track"{{ if gt (len .) 1 }} tabindex="0" role="region" aria-label="Photos"{{ end }}>
+        {{ range . }}<img src="{{ . | relURL }}" alt="{{ $title }}" class="carousel-img" onerror="this.remove()">
+        {{ end }}
+    </div>
+    {{ if gt (len .) 1 }}<div class="carousel-hint">{{ len . }} photos, scroll sideways ↔</div>{{ end }}
+</div>
+{{- end -}}

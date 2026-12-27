@@ -12,8 +12,9 @@ When asked to add a picture:
 2. Make a web copy with the recipe's next free number, counting existing
    `img.vjbe.net` photos too:
    `magick original.jpg -auto-orient -resize '1600x1600>' -strip -quality 80 static/img/<recipe>N.webp`
-3. Add `img/<recipe>N.webp` to `images:` in the recipe's frontmatter. The best shot of
-   the finished dish goes first; steps follow in cooking order.
+3. Decide what it shows. The finished dish: add `img/<recipe>N.webp` to `images:` in
+   the frontmatter. A step in the process: add `![what it shows](/img/<recipe>N.webp)`
+   indented under that step. See `CONTRIBUTING.md`.
 4. Build, and check that the photo shows up on the page.
 5. Move the original, with its description, to `img-inbox/done/<recipe>/`.
 

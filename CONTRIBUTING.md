@@ -28,3 +28,18 @@ small in that spot, and several in a row sit side by side.
 
 Photos kept in this repo go in `static/img/`. Any full URL works too.
 Recipes without a finished photo can skip the frontmatter.
+
+## Sources
+
+List where a recipe came from under `sources:` in the frontmatter, written as a
+Chicago 17 bibliography entry. Markdown works, so use `*...*` for italics, and
+wrap the whole entry in single quotes.
+
+```
+---
+sources:
+  - 'Lastname, Firstname. "Title of the Article." *Newspaper*, January 5, 2026. https://example.com/article.'
+---
+```
+
+Leave out anything you don't know rather than guessing.

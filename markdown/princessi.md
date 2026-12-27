@@ -1,6 +1,8 @@
 ---
 images:
   - img/princessi.webp
+sources:
+  - '"Bulgarian Princesa Recipe (Traditional Open-Faced Toast)." Balkan Recipes, April 14, 2026. https://balkanrecipes.com/bulgarian-princesa-recipe/.'
 ---
 # Princessi (Bulgarian Toast)
 

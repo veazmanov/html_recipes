@@ -427,6 +427,21 @@ figcaption {
   object-fit: cover;
 }
 
+/* Recipe page: sources, as a Chicago bibliography with hanging indents */
+
+.sources {
+  margin-top: 2.5rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.sources p {
+  padding-left: 1.8rem;
+  text-indent: -1.8rem;
+  margin-bottom: 0.5rem;
+  overflow-wrap: anywhere;
+}
+
 /* Recipe page: photos */
 
 /* Step photos: small, in a row under the step they belong to. */

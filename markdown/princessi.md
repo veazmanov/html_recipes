@@ -1,3 +1,7 @@
+---
+images:
+  - img/princessi.webp
+---
 # Princessi (Bulgarian Toast)
 
 Serves 2–3 · 20 minutes

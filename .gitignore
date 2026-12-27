@@ -1,2 +1,6 @@
-html
-manifest.json
+public
+resources
+.hugo_build.lock
+.DS_Store
+# full-size originals; the web copies live in static/img
+/img-inbox

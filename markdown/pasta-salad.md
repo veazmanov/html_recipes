@@ -17,7 +17,7 @@ thumbnail: https://img.vjbe.net/pasta-salad1.webp
 - [ ] 1 cucumber
 - [ ] red onion
 - [ ] 2 ripe avocados
-- [ ] [dressing](https://recipes.vjbe.net/recipe.php?name=vinaigrette)
+- [ ] [dressing](/vinaigrette/)
 - [ ] feta
 
 ## Instructions

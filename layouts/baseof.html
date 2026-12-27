@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ if .IsPage }}{{ partial "title.html" . }} | {{ end }}{{ site.Title }}</title>
+    {{ partial "theme.html" . }}
+    {{ with resources.Get "style.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+</head>
+<body>
+    <article class="container">
+        {{ partial "masthead.html" . }}
+        {{ block "main" . }}{{ end }}
+    </article>
+    {{ block "scripts" . }}{{ end }}
+    {{ partial "footer.html" . }}
+</body>
+</html>

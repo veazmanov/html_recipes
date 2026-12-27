@@ -32,4 +32,4 @@ Serves 4 · 2 hours
 - [ ] Nestle in the thighs and drumsticks, skin side up. Cover and simmer gently for 25 minutes. Add the breast pieces, bacon, shallots and mushrooms and simmer uncovered for another 20–25 minutes, until the legs are tender and the thickest part of the breast reaches 74°C.
 - [ ] Lift out the chicken and discard the herbs. Skim off excess fat and simmer the sauce until it coats a spoon. Taste for salt and pepper, return the chicken and scatter over the parsley.
 
-Serve with [mashed potatoes](recipe.php?name=mashed-potatoes) to soak up the sauce.
+Serve with [mashed potatoes](/mashed-potatoes/) to soak up the sauce.

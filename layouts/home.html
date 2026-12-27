@@ -1,0 +1,28 @@
+{{ define "main" }}
+<div class="search-container">
+    <input type="text" id="recipeSearch" placeholder="Search recipes..." autocomplete="off">
+</div>
+<div class="recipe-grid" id="recipeGrid">
+    {{ range sort site.RegularPages "File.ContentBaseName" }}
+    {{ $title := partial "title.html" . }}
+    <a href="{{ .RelPermalink }}" class="recipe-card" data-title="{{ lower $title }}">
+        <div class="card-body">
+            <h3>{{ $title }}</h3>
+            <span class="view-link">View Recipe →</span>
+        </div>
+    </a>
+    {{ end }}
+</div>
+{{ end }}
+
+{{ define "scripts" }}
+<script>
+    const cards = document.querySelectorAll('.recipe-card');
+    document.getElementById('recipeSearch').addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase();
+        cards.forEach((card) => {
+            card.style.display = card.dataset.title.includes(query) ? '' : 'none';
+        });
+    });
+</script>
+{{ end }}

@@ -21,6 +21,8 @@ thumbnail: https://img.vjbe.net/snijbonen1.webp
 
 - `images` is the ordered list of full image URLs for the carousel.
   They don't have to live on img.vjbe.net — any reachable URL works.
+  Images kept in this repo go in `static/img/` and are listed as
+  `img/name.webp`.
 - `thumbnail` is optional — it defaults to the first image in `images`
   if omitted. (Not used yet, but reserved for a future recipe-card
   thumbnail on the index page.)

@@ -1,5 +1,6 @@
 ---
 images:
+  - img/bob-ciorba8.webp
   - https://img.vjbe.net/bob-ciorba1.webp
   - https://img.vjbe.net/bob-ciorba2.webp
   - https://img.vjbe.net/bob-ciorba3.webp

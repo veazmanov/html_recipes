@@ -1,12 +1,11 @@
-#!/opt/homebrew/bin/bash
+#!/usr/bin/env bash
+# Build the site and mirror it to the server. --delete removes anything
+# there that is no longer part of the build, such as renamed recipes.
+set -euo pipefail
+cd "$(dirname "$0")"
 
-./build
-cd ../
+hugo --cleanDestinationDir
+rsync -rlvz --checksum --delete --omit-dir-times --chmod=D775,F644 \
+  public/ elgersmav@hetzner:/var/www/vjbe.net/html/recipes/
 
-ssh elgersmav@hetzner "rm -rf ~/html/recipes/html"
-deploy recipes recipes
-
-url=https://recipes.vjbe.net
-echo "$url"
-
-firefox $url
+echo "https://recipes.vjbe.net"

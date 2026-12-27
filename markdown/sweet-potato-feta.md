@@ -1,6 +1,6 @@
 # Sweet potato feta
 
-A side dish for [lentil chili](recipe.php?name=lentil-chili), or anything else.
+A side dish for [lentil chili](/lentil-chili/), or anything else.
 
 ## Ingredientos
 

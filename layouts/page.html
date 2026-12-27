@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="recipe-tools">
+    <a href="{{ "/" | relURL }}">← All recipes</a>
+    <button type="button" class="print-button" onclick="window.print()">Print</button>
+    <button type="button" class="print-button" onclick="printIngredients()">Print ingredients</button>
+</div>
+{{ .Content }}
+{{ $title := partial "title.html" . }}
+{{ with .Params.images }}
+<div class="carousel-container">
+    <div class="carousel-track"{{ if gt (len .) 1 }} tabindex="0" role="region" aria-label="Photos"{{ end }}>
+        {{ range . }}<img src="{{ . | relURL }}" alt="{{ $title }}" class="carousel-img" loading="lazy" onerror="this.remove()">
+        {{ end }}
+    </div>
+    {{ if gt (len .) 1 }}<div class="carousel-hint">{{ len . }} photos, scroll sideways ↔</div>{{ end }}
+</div>
+{{ end }}
+{{ end }}
+
+{{ define "scripts" }}
+{{ with resources.Get "recipe.js" | fingerprint }}<script src="{{ .RelPermalink }}" data-recipe="{{ $.File.ContentBaseName }}"></script>{{ end }}
+{{ end }}

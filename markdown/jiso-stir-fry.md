@@ -24,4 +24,4 @@ images:
 5. [ ] Toss on high heat for 1–2 minutes until the sauce is thick and glossy.
 6. [ ] Serve hot over the prepared rice.
 
-Pro tip: serve with a [boiled egg](./recipe.php?name=eggs)
+Pro tip: serve with a [boiled egg](/eggs/)

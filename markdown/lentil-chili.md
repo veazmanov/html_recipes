@@ -34,6 +34,6 @@
 5. Simmer: Stir in the lentils and beans, bring to a boil, then turn down to a gentle simmer. Cook uncovered for 15-20 minutes, stirring now and then, until the chili has thickened. Add a splash of water if it gets too thick.
 6. Taste and adjust: Add the lime juice, then adjust with salt, pepper, or a bit more sugar/chocolate if it needs rounding out.
 
-Serve: Serve hot over rice, with a dollop of sour cream or yoghurt, fresh cilantro on top, and tortilla chips on the side. Goes well with [sweet potato feta](recipe.php?name=sweet-potato-feta).
+Serve: Serve hot over rice, with a dollop of sour cream or yoghurt, fresh cilantro on top, and tortilla chips on the side. Goes well with [sweet potato feta](/sweet-potato-feta/).
 
 **Note:** Canned lentils are already cooked, so they only need to heat through and soak up the sauce. Don't simmer much longer than 20 minutes or they turn mushy. Like the meat version, it's even better the next day.

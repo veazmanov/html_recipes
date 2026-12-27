@@ -1,12 +1,12 @@
 ---
 images:
-  - veggie-couscous1.webp
-thumbnail: veggie-couscous1.webp
+  - https://img.vjbe.net/veggie-couscous1.webp
+thumbnail: https://img.vjbe.net/veggie-couscous1.webp
 ---
 
 
 # Veggie Couscous
 
 - [ ] grilled vegetables
-- [ ] [yoghurt sauce](https://recipes.vjbe.net/recipe.php?name=yoghurt-sauce)
+- [ ] [yoghurt sauce](/yoghurt-sauce/)
 - [ ] couscous

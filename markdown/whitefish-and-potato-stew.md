@@ -1,3 +1,7 @@
+---
+images:
+  - img/whitefish-and-potato-stew1.webp
+---
 # Whitefish and Potato Stew
 
 Serves 2 · 45 minutes

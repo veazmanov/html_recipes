@@ -34,7 +34,7 @@
 }
 
 html {
-  font-size: 18px;
+  font-size: 21px;
 }
 
 body {
@@ -366,6 +366,8 @@ ol li.step {
   ol li.current {
     background: var(--panel);
     box-shadow: 0 0 0 0.5rem var(--panel), -0.2rem 0 0 0.5rem var(--accent);
+    font-size: 1.3em;
+    line-height: 1.4;
     margin-block: 1.4rem;
   }
 
@@ -528,7 +530,7 @@ footer {
 
 @media (max-width: 600px) {
   html {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .container {

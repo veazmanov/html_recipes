@@ -44,22 +44,21 @@ function save(key, value) {
     });
 })();
 
-// Numbered instructions: clicking step N marks steps 1..N done.
-// Clicking the last done step again steps back by one.
+// Numbered instructions: clicking a step makes it the current one, shown
+// bigger, and ticks off the steps before it. Clicking it again clears that.
 (function () {
     const key = 'steps:' + recipe;
     const saved = load(key);
     document.querySelectorAll('.container ol').forEach((list, listIndex) => {
         const steps = Array.from(list.children).filter((el) => el.tagName === 'LI');
-        let done = saved[listIndex] || 0;
+        let current = saved[listIndex] || 0; // Counted from 1; 0 is none.
         const render = () => steps.forEach((step, i) => {
-            step.classList.toggle('done', i < done);
-            // Highlight the next step, but only once cooking has started.
-            step.classList.toggle('current', done > 0 && i === done);
+            step.classList.toggle('done', i + 1 < current);
+            step.classList.toggle('current', i + 1 === current);
         });
         const select = (i) => {
-            done = (done === i + 1) ? i : i + 1;
-            saved[listIndex] = done;
+            current = (current === i + 1) ? 0 : i + 1;
+            saved[listIndex] = current;
             save(key, saved);
             render();
         };

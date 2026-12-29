@@ -361,7 +361,7 @@ ol li.step {
     color: var(--ink-muted);
   }
 
-  /* The next step to do. The shadows extend the panel into the margins
+  /* The step you clicked. The shadows extend the panel into the margins
      without moving the text. */
   ol li.current {
     background: var(--panel);

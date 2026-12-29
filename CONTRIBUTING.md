@@ -1,7 +1,7 @@
 Send me your photos in any format, or link to them by full URL.
 
 Use task lists [ ] for ingredients and a numbered list for the steps.
-Clicking step 3 ticks off steps 1 to 3.
+Clicking step 3 makes it bigger and ticks off steps 1 and 2.
 
 ## Photos
 

@@ -1,5 +1,5 @@
 baseURL = "https://recipes.vjbe.net/"
-languageCode = "en"
+locale = "en"
 title = "Recipes"
 contentDir = "markdown"
 disableKinds = ["taxonomy", "term", "RSS", "section"]

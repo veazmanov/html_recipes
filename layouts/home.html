@@ -1,6 +1,12 @@
 {{ define "main" }}
 <div class="search-container">
     <input type="text" id="recipeSearch" placeholder="Search recipes..." autocomplete="off">
+    <fieldset class="diet-filter">
+        <legend>Show</legend>
+        <label><input type="radio" name="diet" value="" checked>All</label>
+        <label><input type="radio" name="diet" value="vegetarian">Vegetarian</label>
+        <label><input type="radio" name="diet" value="vegan">Vegan</label>
+    </fieldset>
 </div>
 <section id="mostUsed" hidden>
     <h2>Most used</h2>
@@ -10,7 +16,7 @@
 <div class="recipe-grid" id="recipeGrid">
     {{ range sort site.RegularPages "File.ContentBaseName" }}
     {{ $title := partial "title.html" . }}
-    <a href="{{ .RelPermalink }}" class="recipe-card" data-recipe="{{ .File.ContentBaseName }}" data-title="{{ lower $title }}{{ with .Params.diet }} {{ . }}{{ if eq . "vegan" }} vegetarian{{ end }}{{ end }}">
+    <a href="{{ .RelPermalink }}" class="recipe-card" data-diet="{{ .Params.diet }}" data-recipe="{{ .File.ContentBaseName }}" data-title="{{ lower $title }}{{ with .Params.diet }} {{ . }}{{ if eq . "vegan" }} vegetarian{{ end }}{{ end }}">
         <div class="card-body">
             <h3>{{ $title }}</h3>
             {{ with .Params.diet }}<span class="diet">{{ . }}</span>{{ end }}
@@ -24,7 +30,10 @@
 <script>
     const cards = [...document.querySelectorAll('#recipeGrid .recipe-card')];
     const search = document.getElementById('recipeSearch');
+    const diets = document.querySelector('.diet-filter');
     const mostUsed = document.getElementById('mostUsed');
+
+    const diet = () => diets.querySelector(':checked').value;
 
     // Counted in recipe.js, and kept only in this browser.
     function showMostUsed() {
@@ -42,18 +51,21 @@
             copy.style.display = '';
             return copy;
         }));
-        mostUsed.hidden = !top.length || search.value !== '';
+        mostUsed.hidden = !top.length || search.value !== '' || diet() !== '';
     }
 
     function filter() {
         const query = search.value.toLowerCase();
         cards.forEach((card) => {
-            card.style.display = card.dataset.title.includes(query) ? '' : 'none';
+            // Vegan recipes are vegetarian too.
+            const fits = !diet() || card.dataset.diet === diet() || card.dataset.diet === 'vegan';
+            card.style.display = fits && card.dataset.title.includes(query) ? '' : 'none';
         });
         showMostUsed();
     }
 
     search.addEventListener('input', filter);
+    diets.addEventListener('change', filter);
     // Also runs when coming back with the back button.
     window.addEventListener('pageshow', filter);
     filter();

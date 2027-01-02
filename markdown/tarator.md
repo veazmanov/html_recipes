@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 # Tarator (Bulgarian Cold Cucumber Soup)
 
 ## What do you need?

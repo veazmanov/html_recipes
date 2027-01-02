@@ -1,4 +1,5 @@
 ---
+diet: vegan
 images:
    - img/dahl1.webp
 ---

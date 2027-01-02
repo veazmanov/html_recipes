@@ -1,4 +1,5 @@
 ---
+diet: vegetarian
 images:
   - img/veggie-couscous1.webp
 ---

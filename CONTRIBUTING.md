@@ -3,6 +3,19 @@ Send me your photos in any format, or link to them by full URL.
 Use task lists [ ] for ingredients and a numbered list for the steps.
 Clicking step 3 makes it bigger and ticks off steps 1 and 2.
 
+## Vegan and vegetarian
+
+Add `diet: vegan` or `diet: vegetarian` to the frontmatter, and leave it out for
+meat and fish. Judge the recipe by its ingredients list, including what it is
+served with. If it offers a choice, such as vegetable or chicken stock, go by
+the meat-free one. Searching for "vegetarian" finds the vegan recipes too.
+
+```
+---
+diet: vegan
+---
+```
+
 ## Photos
 
 There are two kinds, and where you put them decides which is which.

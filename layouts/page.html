@@ -8,6 +8,7 @@
        markdown has them, with neighbours grouped into one row. */ -}}
 {{ $content := .Content | replaceRE `((?:<a class="step-photo".*?</a>\s*)+)` `<span class="step-photos">$1</span>` }}
 {{ $finished := partial "finished.html" . }}
+{{ with .Params.diet }}{{ $finished = printf "<p class=\"diet\">%s</p>\n%s" . $finished }}{{ end }}
 {{ replace $content "</h1>" (printf "</h1>\n%s" $finished) 1 | safeHTML }}
 {{ with .Params.sources }}
 <section class="sources">

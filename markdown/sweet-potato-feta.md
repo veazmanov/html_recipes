@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 # Sweet potato feta
 
 A side dish for [lentil chili](/lentil-chili/), or anything else.

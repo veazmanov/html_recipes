@@ -1,3 +1,6 @@
+---
+diet: vegan
+---
 
 # Steamed Broccoli
 

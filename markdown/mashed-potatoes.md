@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 # Mashed Potatoes
 
 Serves 4 as a side · 30 minutes

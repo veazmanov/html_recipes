@@ -1,4 +1,5 @@
 ---
+diet: vegetarian
 images:
 - img/shopska-salad1.webp
 

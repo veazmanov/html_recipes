@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 # Mushroom Risotto
 
 ## What do you need?

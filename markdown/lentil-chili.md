@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 # Lentil chili (veggie chili con carne)
 
 ## Ingredientos

@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 
 # Eggs (soft boiled)
 

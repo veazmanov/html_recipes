@@ -1,4 +1,5 @@
 ---
+diet: vegetarian
 images:
   - img/pasta-salad1.webp
 ---

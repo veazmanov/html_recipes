@@ -1,4 +1,5 @@
 ---
+diet: vegetarian
 images:
   - img/princessi.webp
 sources:

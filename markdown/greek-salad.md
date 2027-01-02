@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 
 # What do you need?
 

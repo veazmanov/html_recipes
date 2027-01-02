@@ -1,4 +1,5 @@
 ---
+diet: vegan
 images:
   - img/bob-ciorba8.webp
 ---

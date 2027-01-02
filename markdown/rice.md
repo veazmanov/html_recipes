@@ -1,3 +1,6 @@
+---
+diet: vegan
+---
 # Rice
 
 - ratio 2:1 water

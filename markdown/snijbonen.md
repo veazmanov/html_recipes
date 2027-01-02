@@ -1,3 +1,6 @@
+---
+diet: vegetarian
+---
 
 The secret to boiling them perfectly is all about precision—because they are flat, they cook much faster than standard round green beans, and they can go from vibrant and crisp to mushy and gray in a flash.
 
